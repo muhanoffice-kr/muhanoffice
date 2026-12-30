@@ -1,0 +1,25 @@
+name: "교육 사용 후기 / Education review"
+description: "학교·학원·학생 사용 후기 / School, academy and student reviews"
+title: "[교육 후기] "
+labels: ["review", "education"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        교육에서 써본 솔직한 후기 부탁해요. 접수하면 확인하고 바로 수정해 새 버전으로 알려드릴게요.
+        Honest education reviews welcome. We check, fix right away, and report back in a new release.
+  - type: dropdown
+    id: who
+    attributes:
+      label: "누가 썼나요 / Who used it"
+      options: ["학생 / Student", "교사 / Teacher", "학원 / Academy", "학부모 / Parent", "기타 / Other"]
+  - type: textarea
+    id: review
+    attributes:
+      label: "후기 / Review"
+    validations:
+      required: true
+  - type: textarea
+    id: wish
+    attributes:
+      label: "교육에 더 있으면 좋은 것 / What would help education"
