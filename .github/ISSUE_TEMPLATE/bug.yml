@@ -1,0 +1,26 @@
+name: "버그 신고 / Bug report"
+description: "안 되는 것을 알려주세요. 접수하면 바로 확인·수정합니다 / Report a bug; we check and fix right away"
+title: "[버그] "
+labels: ["bug", "review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        접수하면 바로 수정해요: 접수 확인 → 재현·확인 → 수정 → 새 버전 릴리스 → 리뷰어에게 결과 안내.
+  - type: textarea
+    id: what
+    attributes:
+      label: "무엇이 안 됐나요 / What went wrong"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "어떻게 하면 다시 생기나요 / Steps to reproduce"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: "기기·버전·파일 종류 / Device, version, file type"
+      placeholder: "예: Android, 1.26, .hwp"
