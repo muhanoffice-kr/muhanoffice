@@ -1,0 +1,28 @@
+name: "의견·칭찬 / Feedback & praise"
+description: "솔직한 리뷰와 의견을 남겨주세요 / Share honest feedback"
+title: "[리뷰] "
+labels: ["review", "feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        솔직한 의견 부탁해요. 좋았던 점도, 불편했던 점도 그대로 써주세요. 가짜 리뷰나 보상은 없어요.
+        접수하면 바로 수정해요: 접수 확인 → 재현·확인 → 수정 → 새 버전 릴리스 → 리뷰어에게 결과 안내.
+        Please share honest feedback. When it arrives: confirm → reproduce/check → fix → new release → tell the reviewer.
+  - type: textarea
+    id: good
+    attributes:
+      label: "좋았던 점 / What worked"
+    validations:
+      required: false
+  - type: textarea
+    id: bad
+    attributes:
+      label: "불편했던 점·바꿨으면 하는 점 / What was inconvenient"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: "기기·버전 / Device & version"
+      placeholder: "예: Windows, 무한오피스 1.26"
